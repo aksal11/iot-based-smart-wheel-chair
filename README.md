@@ -16,6 +16,9 @@ This project presents a **low-cost smart wheelchair prototype** that integrates:
 
 Due to hardware cost constraints, **eye-blink detection is implemented using a laptop webcam**, making the system modular and scalable.
 
+## Diagram
+![System Architecture Diagram](diagram.png)
+
 
 
 ##  Control Mechanism (Eye Blink Logic)
